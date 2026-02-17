@@ -1,0 +1,21 @@
+[package]
+name = "file_manager"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+runix-core   = { workspace = true }
+runix-layout = { workspace = true }
+runix-render = { workspace = true }
+runix-events = { workspace = true }
+
+vello      = { workspace = true }
+wgpu       = { workspace = true }
+peniko     = { workspace = true }
+kurbo      = { workspace = true }
+taffy      = { workspace = true }
+winit      = { workspace = true }
+pollster   = { workspace = true }
+log        = { workspace = true }
+env_logger = { workspace = true }
+image      = "0.24" # For icon decoding if needed

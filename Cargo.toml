@@ -1,0 +1,49 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/runix-core",
+    "crates/runix-layout",
+    "crates/runix-render",
+    "crates/runix-events",
+    "examples/counter",
+    "examples/gradient_triangle",
+    "examples/rotating_triangle",
+    "examples/dock",
+    "examples/file_manager",
+]
+default-members = ["examples/counter"]
+
+[workspace.dependencies]
+# Runix internal crates
+runix-core   = { path = "crates/runix-core" }
+runix-layout = { path = "crates/runix-layout" }
+runix-render = { path = "crates/runix-render" }
+runix-events = { path = "crates/runix-events" }
+
+# Rendering
+vello  = "0.7"
+wgpu   = "27"
+peniko = "0.6"
+kurbo  = "0.13"
+
+# Layout
+taffy = "0.9"
+
+# Text
+parley = "0.7"
+
+# Windowing
+winit = "0.30"
+
+# Utilities
+log        = "0.4"
+env_logger = "0.11"
+bitflags   = "2"
+pollster   = "0.4"
+
+[profile.release]
+strip = true      # Removes symbols
+opt-level = "z"   # Optimize for size
+lto = true        # Link Time Optimization
+codegen-units = 1 # Better optimization, slower build
+panic = "abort"   # Don't print panic messages, just abort

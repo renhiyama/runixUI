@@ -1,0 +1,11 @@
+[package]
+name = "runix-layout"
+version = "0.1.0"
+edition = "2021"
+description = "Taffy-based layout engine bridge for Runix UI"
+
+[dependencies]
+runix-core = { workspace = true }
+taffy      = { workspace = true }
+kurbo      = { workspace = true }
+log        = { workspace = true }

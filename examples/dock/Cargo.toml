@@ -1,0 +1,26 @@
+[package]
+name = "dock"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+smithay-client-toolkit = { version = "0.19" }
+
+wayland-client = "0.31"
+wayland-protocols = { version = "0.32", features = ["client"] }
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+wayland-backend = { version = "0.3.3", features = ["client_system"] }
+raw-window-handle = "0.6"
+
+runix-core   = { workspace = true }
+runix-layout = { workspace = true }
+runix-render = { workspace = true }
+runix-events = { workspace = true }
+vello        = { workspace = true }
+wgpu         = { workspace = true }
+peniko       = { workspace = true }
+kurbo        = { workspace = true }
+taffy        = { workspace = true }
+env_logger   = { workspace = true }
+pollster     = { workspace = true }
+log          = { workspace = true }

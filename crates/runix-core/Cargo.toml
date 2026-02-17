@@ -1,0 +1,12 @@
+[package]
+name = "runix-core"
+version = "0.1.0"
+edition = "2021"
+description = "Core widget tree and state management for Runix UI"
+
+[dependencies]
+taffy    = { workspace = true }
+peniko   = { workspace = true }
+kurbo    = { workspace = true }
+bitflags = { workspace = true }
+log      = { workspace = true }
