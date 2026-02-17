@@ -1,0 +1,10 @@
+[package]
+name = "hmr_logic"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+runix-hmr = { workspace = true }

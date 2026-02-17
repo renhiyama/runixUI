@@ -5,11 +5,15 @@ members = [
     "crates/runix-layout",
     "crates/runix-render",
     "crates/runix-events",
+    "crates/runix-hmr",
     "examples/counter",
     "examples/gradient_triangle",
     "examples/rotating_triangle",
     "examples/dock",
     "examples/file_manager",
+    "examples/panic_test",
+    "examples/hmr",
+    "examples/hmr_logic",
 ]
 default-members = ["examples/counter"]
 
@@ -19,6 +23,7 @@ runix-core   = { path = "crates/runix-core" }
 runix-layout = { path = "crates/runix-layout" }
 runix-render = { path = "crates/runix-render" }
 runix-events = { path = "crates/runix-events" }
+runix-hmr    = { path = "crates/runix-hmr" }
 
 # Rendering
 vello  = "0.7"
@@ -46,4 +51,3 @@ strip = true      # Removes symbols
 opt-level = "z"   # Optimize for size
 lto = true        # Link Time Optimization
 codegen-units = 1 # Better optimization, slower build
-panic = "abort"   # Don't print panic messages, just abort

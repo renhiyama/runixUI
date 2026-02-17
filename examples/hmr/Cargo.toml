@@ -1,0 +1,14 @@
+[package]
+name = "hmr"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libloading = "0.8"
+notify = "6.1"
+hmr_logic = { path = "../hmr_logic" }
+runix-hmr = { workspace = true }
+
+[features]
+default = []
+dynamic = []

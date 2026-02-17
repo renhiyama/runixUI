@@ -4,6 +4,9 @@ version = "0.1.0"
 edition = "2021"
 description = "Core widget tree and state management for Runix UI"
 
+[lib]
+crate-type = ["rlib", "dylib"]
+
 [dependencies]
 taffy    = { workspace = true }
 peniko   = { workspace = true }

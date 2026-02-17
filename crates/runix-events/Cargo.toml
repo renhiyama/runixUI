@@ -4,6 +4,9 @@ version = "0.1.0"
 edition = "2021"
 description = "Hit testing and event dispatch for Runix UI"
 
+[lib]
+crate-type = ["rlib", "dylib"]
+
 [dependencies]
 runix-core = { workspace = true }
 log        = { workspace = true }

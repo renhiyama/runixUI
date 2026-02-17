@@ -1,0 +1,9 @@
+[package]
+name = "runix-hmr"
+version = "0.1.0"
+edition = "2021"
+description = "HMR support and utilities for Runix UI"
+
+[dependencies]
+libloading = "0.8"
+log = "0.4"
